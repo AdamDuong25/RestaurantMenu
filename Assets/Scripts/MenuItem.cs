@@ -8,5 +8,5 @@ public class MenuItem
     public string productName;
     public string description;
     public float price;
-    public Sprite icon;
+    public Sprite image;
 }

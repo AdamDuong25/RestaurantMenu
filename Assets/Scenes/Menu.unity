@@ -1390,6 +1390,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1486634019}
   m_CullTransparentMesh: 1
+--- !u!224 &1557806557 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 4437995512902797030, guid: 459156f68c223a441a0376b53a2f5c1d, type: 3}
+  m_PrefabInstance: {fileID: 7355690505117789278}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1572658308
 GameObject:
   m_ObjectHideFlags: 0
@@ -2503,79 +2508,81 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0d2f1a47e0b29a489920136f67938ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuList
+  prefabFoodItem: {fileID: 2934131236557422303, guid: 7f691ffcb694745419f0db695369cf4f, type: 3}
+  transformFoodGroup: {fileID: 1557806557}
   menuItems:
   - ID: 1
     category: Alkuruoka
     productName: Bruschetta
     description: "Paahdettua leip\xE4\xE4, tomaattia, basilikaa ja oliivi\xF6ljy\xE4"
     price: 7.5
-    icon: {fileID: 5606346243244462297, guid: 130c6dc8901c76040bbe0d481be0d003, type: 3}
+    image: {fileID: 0}
   - ID: 2
     category: Alkuruoka
     productName: Caprese
     description: "Mozzarellaa, tomaattia, basilikaa ja oliivi\xF6ljy\xE4"
     price: 8.9
-    icon: {fileID: -8612463248183588659, guid: 17e878350e516854b8b8a3824e7ceb1c, type: 3}
+    image: {fileID: 0}
   - ID: 3
     category: Alkuruoka
     productName: Focaccia
     description: "Talon focacciaa ja yrtti\xF6ljy\xE4"
     price: 6.5
-    icon: {fileID: -1988883951532179545, guid: bd733d9c066e9d342a367b4ceae7aac7, type: 3}
+    image: {fileID: 0}
   - ID: 4
     category: "P\xE4\xE4ruoka"
     productName: Pizza Margherita
     description: Tomaattia, mozzarellaa ja basilikaa
     price: 12.9
-    icon: {fileID: 0}
+    image: {fileID: 0}
   - ID: 5
     category: "P\xE4\xE4ruoka"
     productName: Pasta Carbonara
     description: Pastaa, kananmunaa, pecorinoa ja guancialea
     price: 15.5
-    icon: {fileID: 0}
+    image: {fileID: 0}
   - ID: 6
     category: "P\xE4\xE4ruoka"
     productName: Pollo al Limone
     description: Sitruunalla maustettua kanaa ja paahdettuja perunoita
     price: 17.9
-    icon: {fileID: 0}
+    image: {fileID: 0}
   - ID: 7
     category: "J\xE4lkiruoka"
     productName: Tiramisu
     description: Mascarponea, kahvia ja kaakaota
     price: 7.5
-    icon: {fileID: 0}
+    image: {fileID: 0}
   - ID: 8
     category: "J\xE4lkiruoka"
     productName: Panna Cotta
     description: Vaniljaista panna cottaa ja marjakastiketta
     price: 6.9
-    icon: {fileID: 0}
+    image: {fileID: 0}
   - ID: 9
     category: "J\xE4lkiruoka"
     productName: Gelato
     description: "Kolme palloa italialaista j\xE4\xE4tel\xF6\xE4"
     price: 5.9
-    icon: {fileID: 0}
+    image: {fileID: 0}
   - ID: 10
     category: Juoma
     productName: Limonata
     description: Italialainen sitruunalimonadi
     price: 4
-    icon: {fileID: 0}
+    image: {fileID: 0}
   - ID: 11
     category: Juoma
     productName: Aranciata
     description: Italialainen appelsiinilimonaadi
     price: 4
-    icon: {fileID: 0}
+    image: {fileID: 0}
   - ID: 12
     category: Juoma
     productName: Acqua Frizzante
     description: "Hiilihapotettu kivenn\xE4isvesi"
     price: 3.5
-    icon: {fileID: 0}
+    image: {fileID: 0}
 --- !u!114 &2060345711
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2886,6 +2893,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6304252978063260529, guid: 459156f68c223a441a0376b53a2f5c1d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6304252978063260529, guid: 459156f68c223a441a0376b53a2f5c1d, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
@@ -2918,7 +2929,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 6429188325265265334, guid: 459156f68c223a441a0376b53a2f5c1d, type: 3}
+    - {fileID: 2230246556653500671, guid: 459156f68c223a441a0376b53a2f5c1d, type: 3}
+    - {fileID: 6743021479320249782, guid: 459156f68c223a441a0376b53a2f5c1d, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 459156f68c223a441a0376b53a2f5c1d, type: 3}
