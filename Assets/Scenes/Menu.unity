@@ -2534,43 +2534,43 @@ MonoBehaviour:
     productName: Pizza Margherita
     description: Tomaattia, mozzarellaa ja basilikaa
     price: 12.9
-    image: {fileID: 0}
+    image: {fileID: 7793708616970416434, guid: 9fe596dfbac07e341a728c2136f92f72, type: 3}
   - ID: 5
     category: "P\xE4\xE4ruoka"
     productName: Pasta Carbonara
     description: Pastaa, kananmunaa, pecorinoa ja guancialea
     price: 15.5
-    image: {fileID: 0}
+    image: {fileID: 3112869630433560544, guid: 21795380e0a6f36468c2a4e6fedae5a6, type: 3}
   - ID: 6
     category: "P\xE4\xE4ruoka"
     productName: Pollo al Limone
     description: Sitruunalla maustettua kanaa ja paahdettuja perunoita
     price: 17.9
-    image: {fileID: 0}
+    image: {fileID: -5708700373767659220, guid: 0270553efccc0d440bcf807764f08d67, type: 3}
   - ID: 7
     category: "J\xE4lkiruoka"
     productName: Tiramisu
     description: Mascarponea, kahvia ja kaakaota
     price: 7.5
-    image: {fileID: 0}
+    image: {fileID: -7767479193656390691, guid: cea72b512542d5843bd1f3bc7977349e, type: 3}
   - ID: 8
     category: "J\xE4lkiruoka"
     productName: Panna Cotta
     description: Vaniljaista panna cottaa ja marjakastiketta
     price: 6.9
-    image: {fileID: 0}
+    image: {fileID: 2461207206714504367, guid: cbdae58b6883b7c4bab9d59e9377dae8, type: 3}
   - ID: 9
     category: "J\xE4lkiruoka"
     productName: Gelato
     description: "Kolme palloa italialaista j\xE4\xE4tel\xF6\xE4"
     price: 5.9
-    image: {fileID: 0}
+    image: {fileID: -8701722310426286469, guid: 5a93b4e4776d1b342aae5f03e3879ec0, type: 3}
   - ID: 10
     category: Juoma
     productName: Limonata
     description: Italialainen sitruunalimonadi
     price: 4
-    image: {fileID: 0}
+    image: {fileID: 2129403170985710943, guid: 1fee0f357a027474b91cd360ae5124f5, type: 3}
   - ID: 11
     category: Juoma
     productName: Aranciata

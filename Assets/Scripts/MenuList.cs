@@ -9,7 +9,7 @@ public class MenuList : MonoBehaviour
 
   void Start()
   {
-		if (prefabFoodItem == null || menuItems == null) return;
+		if (prefabFoodItem == null || transformFoodGroup == null || menuItems == null) return;
 
     foreach (MenuItem item in menuItems)
     {
