@@ -2516,19 +2516,19 @@ MonoBehaviour:
     productName: Bruschetta
     description: "Paahdettua leip\xE4\xE4, tomaattia, basilikaa ja oliivi\xF6ljy\xE4"
     price: 7.5
-    image: {fileID: 0}
+    image: {fileID: 5606346243244462297, guid: 130c6dc8901c76040bbe0d481be0d003, type: 3}
   - ID: 2
     category: Alkuruoka
     productName: Caprese
     description: "Mozzarellaa, tomaattia, basilikaa ja oliivi\xF6ljy\xE4"
     price: 8.9
-    image: {fileID: 0}
+    image: {fileID: -8612463248183588659, guid: 17e878350e516854b8b8a3824e7ceb1c, type: 3}
   - ID: 3
     category: Alkuruoka
     productName: Focaccia
     description: "Talon focacciaa ja yrtti\xF6ljy\xE4"
     price: 6.5
-    image: {fileID: 0}
+    image: {fileID: -1988883951532179545, guid: bd733d9c066e9d342a367b4ceae7aac7, type: 3}
   - ID: 4
     category: "P\xE4\xE4ruoka"
     productName: Pizza Margherita

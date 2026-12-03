@@ -372,7 +372,7 @@ RectTransform:
   m_GameObject: {fileID: 2872806697282069421}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_LocalScale: {x: 5, y: 5, z: 5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1814664395678244350}
@@ -431,6 +431,7 @@ GameObject:
   - component: {fileID: 7004919395987750225}
   - component: {fileID: 6863756187679551442}
   - component: {fileID: 2973101063311116429}
+  - component: {fileID: 8218500535873300420}
   m_Layer: 5
   m_Name: Food Item
   m_TagString: Untagged
@@ -497,6 +498,22 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &8218500535873300420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2934131236557422303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74fb1be3a7cd6574a999b301bc14fab8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FoodItemView
+  foodName: {fileID: 8364467994217762845}
+  foodDescText: {fileID: 8011453012409647134}
+  foodPrice: {fileID: 3237632878923271119}
+  foodImage: {fileID: 2731789764947652917}
 --- !u!1 &4251085004287835007
 GameObject:
   m_ObjectHideFlags: 0

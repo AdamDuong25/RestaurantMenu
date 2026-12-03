@@ -1,2 +1,13 @@
 fileFormatVersion: 2
 guid: a0d2f1a47e0b29a489920136f67938ba
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - prefabFoodItem: {fileID: 2934131236557422303, guid: 7f691ffcb694745419f0db695369cf4f, type: 3}
+  - transformFoodGroup: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

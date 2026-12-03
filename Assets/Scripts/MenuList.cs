@@ -3,15 +3,21 @@ using UnityEngine;
 
 public class MenuList : MonoBehaviour
 {
-    public GameObject prefabFoodItem;
-    public Transform transformFoodGroup;
-    public List<MenuItem> menuItems;
+  public GameObject prefabFoodItem;
+  public Transform transformFoodGroup;
+  public List<MenuItem> menuItems;
 
-    void Start()
+  void Start()
+  {
+		if (prefabFoodItem == null || menuItems == null) return;
+
+    foreach (MenuItem item in menuItems)
     {
-        foreach (MenuItem item in menuItems)
-        {
-            GameObject foodItem = Instantiate(prefabFoodItem, transformFoodGroup);
-        }
+      GameObject go = Instantiate(prefabFoodItem, transformFoodGroup);
+
+      FoodItemView view = go.GetComponent<FoodItemView>();
+      if (view != null) view.Bind(item);
+      else Debug.LogWarning("FoodItemView missing on prefabFoodItem.", go);
     }
+  }
 }
