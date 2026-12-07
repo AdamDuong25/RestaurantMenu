@@ -17,6 +17,13 @@ public class MenuList : MonoBehaviour
   {
     if (prefabFoodItem == null || transformFoodGroup == null || menuItems == null) return;
 
+    CartManager cartManager = GetComponent<CartManager>();
+    if (cartManager == null)
+    {
+      Debug.LogError("CartManager missing on Script Manager.", this);
+      return;
+    }
+
     foreach (GameObject foodItem in foodItems.Values)
     {
       if (foodItem != null) foodItem.SetActive(false);
@@ -37,7 +44,7 @@ public class MenuList : MonoBehaviour
       // Instantiate a new food item if it doesn't already exist.
       GameObject go = Instantiate(prefabFoodItem, transformFoodGroup);
       FoodItemView view = go.GetComponent<FoodItemView>();
-      if (view != null) view.Bind(item);
+      if (view != null) view.Bind(item, cartManager);
       else Debug.LogWarning("FoodItemView missing on prefabFoodItem.", go);
       foodItems[item] = go;
     }

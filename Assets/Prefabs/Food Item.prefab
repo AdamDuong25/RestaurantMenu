@@ -222,7 +222,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 596242240902308749}
-  - component: {fileID: 4193855034119853002}
   m_Layer: 5
   m_Name: FoodCartGroup
   m_TagString: Untagged
@@ -253,19 +252,6 @@ RectTransform:
   m_AnchoredPosition: {x: -25, y: -25}
   m_SizeDelta: {x: 200, y: 250}
   m_Pivot: {x: 1, y: 1}
---- !u!114 &4193855034119853002
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1579879541023276945}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e42568eec151ebb4bbde38c05c453f48, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BtnMinusPlus
-  itemAmount: {fileID: 8785212164010098442}
 --- !u!1 &2213284968779302972
 GameObject:
   m_ObjectHideFlags: 0
@@ -514,6 +500,7 @@ MonoBehaviour:
   foodDescText: {fileID: 8011453012409647134}
   foodPrice: {fileID: 3237632878923271119}
   foodImage: {fileID: 2731789764947652917}
+  itemAmount: {fileID: 8785212164010098442}
 --- !u!1 &4251085004287835007
 GameObject:
   m_ObjectHideFlags: 0
@@ -719,8 +706,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4193855034119853002}
-        m_TargetAssemblyTypeName: BtnMinusPlus, Assembly-CSharp
+      - m_Target: {fileID: 8218500535873300420}
+        m_TargetAssemblyTypeName: FoodItemView, Assembly-CSharp
         m_MethodName: IncreaseAmount
         m_Mode: 1
         m_Arguments:
@@ -989,8 +976,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4193855034119853002}
-        m_TargetAssemblyTypeName: BtnMinusPlus, Assembly-CSharp
+      - m_Target: {fileID: 8218500535873300420}
+        m_TargetAssemblyTypeName: FoodItemView, Assembly-CSharp
         m_MethodName: DecreaseAmount
         m_Mode: 1
         m_Arguments:
