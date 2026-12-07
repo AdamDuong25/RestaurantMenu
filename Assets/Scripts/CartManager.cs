@@ -50,7 +50,7 @@ public class CartManager : MonoBehaviour
 	}
 
 	// These methods will update the cartItemsText UI element to reflect the current state of the cart.
-	// This method was suggested by ChatGPT.
+	// These methods were suggested by ChatGPT.
 	private void OnEnable()
 	{
 		CartChanged += RefreshCartText;
@@ -99,5 +99,5 @@ public class CartManager : MonoBehaviour
 	{
 		return ((decimal)cents / 100m).ToString("0.00");
 	}
-	// End of cart text update methods
+	// End of cart text update methods.
 }
