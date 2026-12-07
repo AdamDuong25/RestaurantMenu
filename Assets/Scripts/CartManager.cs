@@ -1,9 +1,14 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using TMPro;
 using UnityEngine;
 
 public class CartManager : MonoBehaviour
 {
+	[SerializeField] private TextMeshProUGUI cartItemsText;
+
   public class CartEntry
 	{
 		public MenuItem Item { get; }
@@ -43,4 +48,56 @@ public class CartManager : MonoBehaviour
 
 		CartChanged?.Invoke();
 	}
+
+	// These methods will update the cartItemsText UI element to reflect the current state of the cart.
+	// This method was suggested by ChatGPT.
+	private void OnEnable()
+	{
+		CartChanged += RefreshCartText;
+		RefreshCartText();
+	}
+
+	private void OnDisable() { CartChanged -= RefreshCartText; }
+
+	private void RefreshCartText()
+	{
+		if (cartItemsText == null) return;
+
+		if (entries.Count == 0)
+		{
+			cartItemsText.text = "Ostoskori on tyhjä.";
+			return;
+		}
+
+		StringBuilder text = new StringBuilder();
+		int totalCents = 0;
+
+		foreach (CartEntry entry in entries.Values.OrderBy(entry => entry.Item.productName, StringComparer.CurrentCultureIgnoreCase)) // Sort entries by product name, case-insensitive.
+		{
+			int unitPriceCents = Mathf.RoundToInt(entry.Item.price * 100f);
+			int subtotalCents = unitPriceCents * entry.Quantity;
+			totalCents += subtotalCents;
+
+			text.Append(entry.Item.productName)
+				.Append(" x ")
+				.Append(entry.Quantity)
+				.Append(" = ")
+				.Append(FormatPrice(subtotalCents))
+				.AppendLine(" €");
+		}
+
+		text.AppendLine("--------------------------------------------------");
+		text.AppendLine();
+		text.Append("Yhteensä: ")
+			.Append(FormatPrice(totalCents))
+			.Append(" €");
+
+		cartItemsText.text = text.ToString();
+	}
+
+	private static string FormatPrice(int cents)
+	{
+		return ((decimal)cents / 100m).ToString("0.00");
+	}
+	// End of cart text update methods
 }

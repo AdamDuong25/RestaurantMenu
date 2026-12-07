@@ -2609,6 +2609,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0f4c230a0a22742449aa66c7fb94712b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CartManager
+  cartItemsText: {fileID: 7909815151880184782}
 --- !u!1001 &7355690505117789278
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2961,6 +2962,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Scroll Cart
       objectReference: {fileID: 0}
+    - target: {fileID: 2704320892925727096, guid: c0c4e604e9080cf429e5e0ac7161000a, type: 3}
+      propertyPath: m_text
+      value: "Ostoskori on tyhj\xE4."
+      objectReference: {fileID: 0}
     - target: {fileID: 3444333300158000672, guid: c0c4e604e9080cf429e5e0ac7161000a, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -3070,6 +3075,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c0c4e604e9080cf429e5e0ac7161000a, type: 3}
+--- !u!114 &7909815151880184782 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2704320892925727096, guid: c0c4e604e9080cf429e5e0ac7161000a, type: 3}
+  m_PrefabInstance: {fileID: 7909815151880184781}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
