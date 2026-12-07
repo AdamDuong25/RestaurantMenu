@@ -2576,13 +2576,13 @@ MonoBehaviour:
     productName: Aranciata
     description: Italialainen appelsiinilimonaadi
     price: 4
-    image: {fileID: 0}
+    image: {fileID: -114797627410011106, guid: f4859d04178e9aa48b803620394d470c, type: 3}
   - ID: 12
     category: Juoma
     productName: Acqua Frizzante
     description: "Hiilihapotettu kivenn\xE4isvesi"
     price: 3.5
-    image: {fileID: 0}
+    image: {fileID: 3988565877328606631, guid: 480ba614b65b01b46ab59208b5beb3cf, type: 3}
 --- !u!114 &2060345711
 MonoBehaviour:
   m_ObjectHideFlags: 0

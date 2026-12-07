@@ -11,9 +11,22 @@ public class ButtonsHeader : MonoBehaviour
   {
     if (headerText != null) headerText.text = text;
   }
-  public void TextKaikki() { SetHeaderText("KAIKKI"); }
-  public void TextAlkuruoat() { SetHeaderText("ALKURUOAT"); }
-  public void TextPaaruoat() { SetHeaderText("PÄÄRUOAT"); }
-  public void TextJalkiruoat() { SetHeaderText("JÄLKIRUOAT"); }
-  public void TextJuomat() { SetHeaderText("JUOMAT"); }
+
+  // Vibecoded Section START
+  // Selects the category and updates the header text accordingly.
+  private void SelectCategory(string header, string category)
+  {
+    SetHeaderText(header);
+    MenuList menuList = GetComponent<MenuList>();
+    if (menuList != null) menuList.ShowCategory(category);
+    else Debug.LogWarning("MenuList missing on the header button manager.", this);
+  }
+
+  // Methods for each category button click.
+  public void TextKaikki() { SelectCategory("KAIKKI", null); }
+  public void TextAlkuruoat() { SelectCategory("ALKURUOAT", "Alkuruoka"); }
+  public void TextPaaruoat() { SelectCategory("PÄÄRUOAT", "Pääruoka"); }
+  public void TextJalkiruoat() { SelectCategory("JÄLKIRUOAT", "Jälkiruoka"); }
+  public void TextJuomat() { SelectCategory("JUOMAT", "Juoma"); }
+  // Vibecoded Section END
 }
