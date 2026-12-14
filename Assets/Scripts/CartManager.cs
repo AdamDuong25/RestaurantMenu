@@ -4,9 +4,12 @@ using System.Linq;
 using System.Text;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI; // For the Checkout Button
 
 public class CartManager : MonoBehaviour
 {
+	[SerializeField] private Button checkoutButton;
+	[SerializeField] private GameObject thanksPanel;
 	[SerializeField] private TextMeshProUGUI cartItemsText;
 
   public class CartEntry
@@ -49,6 +52,16 @@ public class CartManager : MonoBehaviour
 		CartChanged?.Invoke();
 	}
 
+	public void ClearCart()
+	{
+		if (entries.Count == 0) return; // Guards the button.
+		entries.Clear();
+		CartChanged?.Invoke();
+
+		// This is a temporary "Thanks Panel" display after clearing the cart.
+		StartCoroutine(EnableThanksPanel());
+	}
+
 	// These methods will update the cartItemsText UI element to reflect the current state of the cart.
 	// These methods were suggested by ChatGPT.
 	private void OnEnable()
@@ -61,6 +74,8 @@ public class CartManager : MonoBehaviour
 
 	private void RefreshCartText()
 	{
+		RefreshCheckoutButton();
+
 		if (cartItemsText == null) return;
 
 		if (entries.Count == 0)
@@ -70,8 +85,8 @@ public class CartManager : MonoBehaviour
 		}
 
 		StringBuilder text = new StringBuilder();
+		
 		int totalCents = 0;
-
 		foreach (CartEntry entry in entries.Values.OrderBy(entry => entry.Item.productName, StringComparer.CurrentCultureIgnoreCase)) // Sort entries by product name, case-insensitive.
 		{
 			int unitPriceCents = Mathf.RoundToInt(entry.Item.price * 100f);
@@ -92,7 +107,16 @@ public class CartManager : MonoBehaviour
 			.Append(FormatPrice(totalCents))
 			.Append(" €");
 
+		// Because a StringBuilder instance is a reference type,
+		// "text" stores a reference to the text buffer rather than the text itself.
+		// Call text.ToString() to produce the final string.
 		cartItemsText.text = text.ToString();
+	}
+
+	private void RefreshCheckoutButton()
+	{
+		if (checkoutButton != null)
+			checkoutButton.interactable = entries.Count > 0;
 	}
 
 	private static string FormatPrice(int cents)
@@ -100,4 +124,14 @@ public class CartManager : MonoBehaviour
 		return ((decimal)cents / 100m).ToString("0.00");
 	}
 	// End of cart text update methods.
+
+	private System.Collections.IEnumerator EnableThanksPanel()
+	{
+		if (thanksPanel != null)
+		{
+			thanksPanel.SetActive(true);
+			yield return new WaitForSeconds(2f); // Show the panel for 2 seconds.
+			thanksPanel.SetActive(false);
+		}
+	}
 }
